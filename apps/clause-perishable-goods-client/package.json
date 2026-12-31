@@ -31,11 +31,11 @@
     "reconnecting-websocket": "^4.0.0-rc5",
     "request": "^2.85.0",
     "rxjs": "^5.5.6",
-    "ws": "^5.2.0",
+    "ws": "^5.2.10",
     "zone.js": "^0.8.19"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "~0.8.0",
+    "@angular-devkit/build-angular": "~22.3.2",
     "@angular/cli": "^6.2.4",
     "@angular/compiler-cli": "^5.2.0",
     "@angular/language-service": "^5.2.0",
